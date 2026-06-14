@@ -1,0 +1,13 @@
+Hours,Attendance,Result
+1,50,Fail
+2,55,Fail
+3,60,Fail
+4,65,Pass
+5,70,Pass
+6,75,Pass
+7,80,Pass
+8,85,Pass
+2,40,Fail
+3,50,Fail
+5,90,Pass
+6,95,Pass
